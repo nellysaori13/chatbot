@@ -42,73 +42,71 @@
     <button onclick="enviarMensaje()">Enviar</button>
   </div>
 
-  <script>
-    
-    const conocimientos = {
-    "hola": "Hola, en que puedo ayudarte?.",
-    "como te llamas?": "Mi nombre es Nelly Saori.",
-    "cuántos años tienes?": "Tengo 21 años.",
-    "dónde naciste?": "Nací en Guadalajara, Jalisco.",
-    "dónde vives?": "Vivo en Guadalajara, Jalisco.",
-    "qué estudias?": "Estudio Ingeniería en Sistemas.",
-    "dónde estudias?": "Estudio en la UVM Guadalajara Sur.",
-    "cuál es tu carrera?": "Mi carrera es Ingeniería en Sistemas.",
-    "cuál es tu universidad?": "UVM Guadalajara Sur.",
-    "qué edad tienes?": "Tengo 21 años.",
-    "qué ciudad es tu favorita?": "Me gusta Roma.",
-    "cuál es tu comida favorita?": "Me gusta la pasta.",
-    "qué te gusta hacer en tu tiempo libre?": "Me gusta cantar, jugar videojuegos y pasar tiempo con mis amigos.",
-    "tienes mascotas?": "Sí, tengo 2 mascotas.",
-    "cómo se llaman tus mascotas?": "Una se llama Cuy y la otra honey.",
-    "qué deporte te gusta?": "Me gusta el fútbol, la F1, el basquet, el americano, el tenis.",
-    "practicas algún deporte?": "voy al gimnasio.",
-    "qué idiomas hablas?": "Hablo español e inglés a nivel B2.",
-    "cuál es tu color favorito?": "Me gusta el negro y aqua.",
-    "tienes hermanos?": "Sí, tengo una hermana.",
-    "cuál es tu película favorita?": "Me gusta 'siniester'.",
-    "cuál es tu música favorita?": "Me gusta el rock y el pop.",
-    "tienes pareja?": "No, actualmente no.",
-    "qué te gusta estudiar?": "Me gusta estudiar programación y tecnología.",
-    "qué lenguaje de programación prefieres?": "Prefiero Python.",
-    "qué piensas de la inteligencia artificial?": "Creo que será nuestro futuro.",
-    "cuál es tu videojuego favorito?": "Me gusta 'Fortnite'.",
-    "cuál es tu meta profesional?": "Quiero ser una buena ingeniera en sistemas y trabajar en tecnología.",
-    "qué hobbies tienes?": "Me gusta leer, cantar y convivir con mis mascotas.",
-    "te gusta viajar?": "Sí, me gusta conocer nuevos lugares.",
-    "cuál es tu lugar favorito en Guadalajara?": "Me gusta el bosque de la primavera.",
-    "qué opinas de la universidad?": "Es una buena escuela, pero no escucha a sus estudiantes.",
-    "qué opinas de tus compañeros?": "Mis compañeros son amigables y colaborativos.",
-    "cómo te sientes hoy?": "Me siento bien, gracias por preguntar.",
-    "qué planes tienes para hoy?": "Hoy planeo estudiar y descansar un poco.",
-    "qué te gusta comer?": "Me gusta comer tacos y pizza.",
-    "prefieres dulce o salado?": "Prefiero lo salado.",
-    "qué color de ropa te gusta?": "Me gusta usar ropa azul o negra.",
-    "tienes algún talento especial?": "Soy buena programando y resolviendo problemas de lógica.",
-    "qué te motiva?": "Me motiva aprender cosas nuevas y mejorar cada día.",
-    "prefieres trabajar solo o en equipo?": "Prefiero trabajar en equipo.",
-    "qué redes sociales usas?": "Uso Instagram y WhatsApp.",
-    "qué tipo de películas te gustan?": "Me gustan las películas de acción y ciencia ficción.",
-    "tienes algún héroe?": "Admiro a varias personas que innovan en tecnología.",
-    "qué opinas de la tecnología?": "La tecnología es increíble y cambia la vida de las personas.",
-    "prefieres ciudad o campo?": "Prefiero la ciudad.",
-    "cuál es tu estación favorita del año?": "Me gusta el verano.",
-    "qué tipo de música escuchas mientras estudias?": "Escucho música instrumental o relajante.",
-    "cuál es tu bebida favorita?": "Me gusta el refresco de cola.",
-    "tienes alguna meta personal?": "Quiero viajar a otros países y conocer nuevas culturas.",
-    "cómo te defines?": "Soy curiosa, creativa y perseverante.",
-    "qué quieres ser de grande?": "Quiero ser una ingeniera en sistemas exitosa.",
-    "qué opinas de tus estudios?": "Me gustan y son un reto interesante.",
-    "cuál es tu asignatura favorita?": "Me gusta programación y matemáticas.",
-    "qué opinas de los exámenes?": "A veces estresantes, pero necesarios.",
-    "prefieres estudiar de día o de noche?": "Prefiero estudiar de noche."
-};
+  
+  <script src="elizadata.js"></script>
+  <script src="elizabot.js"></script>
 
- const numeros = {
-      "cero":0,"uno":1,"dos":2,"tres":3,"cuatro":4,
-      "cinco":5,"seis":6,"siete":7,"ocho":8,"nueve":9,"diez":10
+  <script>
+   
+    const conocimientos = {
+      "hola": "Hola, en qué puedo ayudarte?.",
+      "como te llamas?": "Mi nombre es Nelly Saori.",
+      "cuántos años tienes?": "Tengo 21 años.",
+      "dónde naciste?": "Nací en Guadalajara, Jalisco.",
+      "dónde vives?": "Vivo en Guadalajara, Jalisco.",
+      "qué estudias?": "Estudio Ingeniería en Sistemas.",
+      "dónde estudias?": "Estudio en la UVM Guadalajara Sur.",
+      "cuál es tu carrera?": "Mi carrera es Ingeniería en Sistemas.",
+      "qué edad tienes?": "Tengo 21 años.",
+      "qué ciudad es tu favorita?": "Me gusta Roma.",
+      "cuál es tu comida favorita?": "Me gusta la pasta.",
+      "qué te gusta hacer en tu tiempo libre?": "Me gusta cantar, jugar videojuegos y pasar tiempo con mis amigos.",
+      "tienes mascotas?": "Sí, tengo 2 mascotas.",
+      "cómo se llaman tus mascotas?": "Una se llama Cuy y la otra Honey.",
+      "qué deporte te gusta?": "Me gusta el fútbol, la F1, el básquet, el americano, el tenis.",
+      "practicas algún deporte?": "Voy al gimnasio.",
+      "qué idiomas hablas?": "Hablo español e inglés a nivel B2.",
+      "cuál es tu color favorito?": "Me gusta el negro y aqua.",
+      "tienes hermanos?": "Sí, tengo una hermana.",
+      "cuál es tu película favorita?": "Me gusta 'Siniester'.",
+      "cuál es tu música favorita?": "Me gusta el rock y el pop.",
+      "tienes pareja?": "No, actualmente no.",
+      "qué te gusta estudiar?": "Me gusta estudiar programación y tecnología.",
+      "qué lenguaje de programación prefieres?": "Prefiero Python.",
+      "qué piensas de la inteligencia artificial?": "Creo que será nuestro futuro.",
+      "cuál es tu videojuego favorito?": "Me gusta 'Fortnite'.",
+      "cuál es tu meta profesional?": "Quiero ser una buena ingeniera en sistemas y trabajar en tecnología.",
+      "qué hobbies tienes?": "Me gusta leer, cantar y convivir con mis mascotas.",
+      "te gusta viajar?": "Sí, me gusta conocer nuevos lugares.",
+      "cuál es tu lugar favorito en Guadalajara?": "Me gusta el Bosque de la Primavera.",
+      "qué opinas de la universidad?": "Es una buena escuela, pero no escucha a sus estudiantes.",
+      "qué opinas de tus compañeros?": "Mis compañeros son amigables y colaborativos.",
+      "cómo te sientes hoy?": "Me siento bien, gracias por preguntar.",
+      "qué planes tienes para hoy?": "Hoy planeo estudiar y descansar un poco.",
+      "qué te gusta comer?": "Me gusta comer tacos y pizza.",
+      "prefieres dulce o salado?": "Prefiero lo salado.",
+      "qué color de ropa te gusta?": "Me gusta usar ropa azul o negra.",
+      "tienes algún talento especial?": "Soy buena programando y resolviendo problemas de lógica.",
+      "qué te motiva?": "Me motiva aprender cosas nuevas y mejorar cada día.",
+      "prefieres trabajar solo o en equipo?": "Prefiero trabajar en equipo.",
+      "qué redes sociales usas?": "Uso Instagram y WhatsApp.",
+      "qué tipo de películas te gustan?": "Me gustan las películas de acción y ciencia ficción.",
+      "tienes algún héroe?": "Admiro a varias personas que innovan en tecnología.",
+      "qué opinas de la tecnología?": "La tecnología es increíble y cambia la vida de las personas.",
+      "prefieres ciudad o campo?": "Prefiero la ciudad.",
+      "cuál es tu estación favorita del año?": "Me gusta el verano.",
+      "qué tipo de música escuchas mientras estudias?": "Escucho música instrumental o relajante.",
+      "cuál es tu bebida favorita?": "Me gusta el refresco de cola.",
+      "tienes alguna meta personal?": "Quiero viajar a otros países y conocer nuevas culturas.",
+      "cómo te defines?": "Soy curiosa, creativa y perseverante.",
+      "qué quieres ser de grande?": "Quiero ser una ingeniera en sistemas exitosa.",
+      "qué opinas de tus estudios?": "Me gustan y son un reto interesante.",
+      "cuál es tu asignatura favorita?": "Me gusta programación y matemáticas.",
+      "qué opinas de los exámenes?": "A veces estresantes, pero necesarios.",
+      "prefieres estudiar de día o de noche?": "Prefiero estudiar de noche."
     };
 
-    // Normalización: minúsculas, sin acentos, sin signos
+    
     function normalizar(texto) {
       return texto
         .toLowerCase()
@@ -118,39 +116,25 @@
         .trim();
     }
 
-    // Generamos un diccionario normalizado
+    
     let conocimientosNormalizados = {};
     for (let clave in conocimientos) {
       conocimientosNormalizados[normalizar(clave)] = conocimientos[clave];
     }
 
-    function convertirNumero(txt){
-      if(!isNaN(txt)) return parseInt(txt);
-      return numeros[txt] ?? null;
-    }
+    
+    let eliza = new ElizaBot();
 
     function procesarMensaje(msg){
       msg = normalizar(msg);
-      let partes = msg.split(" ");
 
-      // Operaciones matemáticas
-      let ops = {"mas":"+","menos":"-","por":"*","x":"*","entre":"/"};
-      for(let i=0;i<partes.length;i++){
-        if(ops[partes[i]]){
-          let a = convertirNumero(partes[i-1]);
-          let b = convertirNumero(partes[i+1]);
-          if(a==null || b==null) return "No entendí los números.";
-          switch(ops[partes[i]]){
-            case "+": return `${a+b}`;
-            case "-": return `${a-b}`;
-            case "*": return `${a*b}`;
-            case "/": return b===0 ? "No se puede dividir entre cero." : `${a/b}`;
-          }
-        }
+     
+      if(conocimientosNormalizados[msg]){
+        return conocimientosNormalizados[msg];
       }
 
-      // Respuestas por conocimiento
-      return conocimientosNormalizados[msg] ?? "No sé la respuesta a eso.";
+     
+      return eliza.transform(msg);
     }
 
     function enviarMensaje(){
